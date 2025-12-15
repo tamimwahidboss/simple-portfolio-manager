@@ -1,0 +1,79 @@
+/* spm-frontend.css - simple clean grid */
+.spm-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.25rem;
+    margin: 1.25rem 0;
+}
+.spm-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 3px rgba(6, 6, 7, 0.04);
+    display: flex;
+    flex-direction: column;
+}
+.spm-preview {
+    height: 250px;
+    background-size: cover;
+    background-position: top;
+    background-repeat: no-repeat;
+    transition: all ease-in-out 3s;
+} 
+.spm-preview:hover {
+    background-position: bottom;
+}
+.spm-card-body {
+    padding: 0.9rem;flex: 1;
+}
+.spm-title {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.05rem;
+} 
+.spm-title a {
+    text-decoration: none;
+}
+.spm-excerpt {
+    font-size: 0.95rem;
+    color: #374151;
+    margin-bottom: 0.6rem;
+}
+.spm-meta {
+    font-size: 0.85rem;
+    color: #6b7280;
+    display:flex;
+    gap:0.6rem;
+    justify-content: flex-start;
+    align-items:center;
+}
+.spm-pagination {
+    margin-top: 1rem;
+}
+.spm-pagination ul {
+    list-style: none;
+    padding: 0;
+    display:flex;
+    gap:0.5rem;
+}
+.spm-pagination a,
+.spm-pagination span {
+    padding: 0.35rem 0.6rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    text-decoration: none;
+    color: inherit;
+}
+.spm-filter {
+    margin-bottom: 1rem;
+    display:flex;
+    gap:0.5rem;
+    flex-wrap:wrap;
+}
+.spm-filter-btn {
+    padding: 0.35rem 0.6rem;
+    border-radius: 6px;
+    border:1px solid #e5e7eb;
+    cursor:pointer;
+    background: transparent;
+}
